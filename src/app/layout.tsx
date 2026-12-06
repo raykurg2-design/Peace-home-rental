@@ -1,19 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Figtree } from "next/font/google";
+import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
 import { RegisterSW } from "@/components/RegisterSW";
 import "./globals.css";
 
-const figtree = Figtree({
+const sourceSans = Source_Sans_3({
   subsets: ["latin"],
-  variable: "--font-figtree",
+  variable: "--font-source-sans",
   display: "swap",
 });
 
-const cormorant = Cormorant_Garamond({
+const sourceSerif = Source_Serif_4({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
   style: ["normal", "italic"],
-  variable: "--font-cormorant",
+  variable: "--font-source-serif",
   display: "swap",
 });
 
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s · Peace Home Rental",
   },
   description:
-    "Find your next home with Peace Home Rental. Private rental listings, clear property information, and a smoother rental experience.",
+    "Peace Home Rental, run by Peggy Howard in Palestine, Texas. Browse homes, apply, book a showing, and pay rent in writing.",
   applicationName: "Peace Home Rental",
   appleWebApp: {
     capable: true,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Peace Home Rental",
-    description: "Safe, private & reliable homes you can trust.",
+    description: "Homes for rent with clear terms, written answers, and online applications.",
     images: [{ url: "/og.jpg", width: 1200, height: 630 }],
     type: "website",
   },
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#2C4A3E",
+  themeColor: "#1B3A34",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -53,8 +53,8 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={`${figtree.variable} ${cormorant.variable} antialiased`}>
+    <html lang="en" data-scroll-behavior="smooth">
+      <body className={`${sourceSans.variable} ${sourceSerif.variable} antialiased`}>
         {children}
         <RegisterSW />
       </body>

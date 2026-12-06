@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  serverExternalPackages: ["@electric-sql/pglite", "resend"],
+  serverExternalPackages: ["@electric-sql/pglite", "resend", "stripe"],
   images: {
     remotePatterns: [
       {

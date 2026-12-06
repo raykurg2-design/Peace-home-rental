@@ -10,9 +10,11 @@ import { OFFICE } from "@/lib/listings";
 const links = [
   { href: "/owner", label: "Overview", exact: true },
   { href: "/owner/listings", label: "Listings" },
-  { href: "/owner/inquiries", label: "Inquiries" },
+  { href: "/owner/applications", label: "Applications" },
+  { href: "/owner/bookings", label: "Bookings" },
+  { href: "/owner/payments", label: "Payments" },
   { href: "/owner/messages", label: "Messages" },
-  { href: "/owner/listings/new", label: "Add listing" },
+  { href: "/owner/inbox", label: "Inbox" },
 ];
 
 export function OwnerShell({

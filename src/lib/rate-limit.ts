@@ -105,4 +105,8 @@ export const AUTH_LIMITS = {
   apple: { limit: 10, windowMs: 15 * 60 * 1000 },
   messages: { limit: 20, windowMs: 60 * 60 * 1000 },
   inquiries: { limit: 10, windowMs: 60 * 60 * 1000 },
+  contact: { limit: 8, windowMs: 60 * 60 * 1000 },
+  applications: { limit: 6, windowMs: 60 * 60 * 1000 },
+  bookings: { limit: 12, windowMs: 60 * 60 * 1000 },
+  payments: { limit: 10, windowMs: 60 * 60 * 1000 },
 } as const;

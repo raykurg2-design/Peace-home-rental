@@ -13,11 +13,11 @@ const steps = [
   },
   {
     title: "Tour in person",
-    body: "Request a showing from the listing page. We confirm a time and walk the home with you.",
+    body: "Pick a date on the listing calendar. We confirm the window in writing before you come.",
   },
   {
     title: "Apply online",
-    body: "Submit from your phone. The application fee is shown before you start. Apply does not charge you until you confirm.",
+    body: "Send the application for that home. The fee is shown first, and submitting the form does not charge you.",
   },
   {
     title: "Lease, then keys",

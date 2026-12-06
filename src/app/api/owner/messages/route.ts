@@ -54,7 +54,7 @@ export async function POST(request: Request) {
     const thread = await findThread(threadId);
     if (!thread) return NextResponse.json({ error: "Thread not found." }, { status: 404 });
 
-    const ownerName = access.identity.name || "Peace Home Rental";
+    const ownerName = access.name || "Peace Home Rental";
     const message = await addMessage({
       threadId,
       senderRole: "owner",

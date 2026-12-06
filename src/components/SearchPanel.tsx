@@ -3,17 +3,18 @@
 import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
 import { Search } from "lucide-react";
-import { getMarkets } from "@/lib/listings";
+import { getMarkets, type Market } from "@/lib/listings";
 
 export function SearchPanel({
   initial = {},
   compact = false,
+  markets = getMarkets(),
 }: {
   initial?: { q?: string; city?: string; beds?: string; maxRent?: string };
   compact?: boolean;
+  markets?: Market[];
 }) {
   const router = useRouter();
-  const markets = getMarkets();
   const [q, setQ] = useState(initial.q ?? "");
   const [city, setCity] = useState(initial.city ?? "");
   const [beds, setBeds] = useState(initial.beds ?? "");

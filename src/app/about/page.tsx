@@ -11,20 +11,19 @@ export default function AboutPage() {
     <Shell>
       <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
         <p className="text-xs font-semibold tracking-[0.2em] text-action uppercase">About</p>
-        <h1 className="mt-3 font-display text-5xl text-ink">One office for private rentals</h1>
+        <h1 className="mt-3 font-display text-5xl text-ink">A small office you can write to</h1>
         <p className="mt-5 text-lg text-ink-muted">
-          {OFFICE.name} manages private homes across multiple markets. We keep listings clear, photography honest, and
-          the path from tour to lease straightforward.
+          {OFFICE.name} is run by {OFFICE.owner} from {OFFICE.city}, {OFFICE.state}. The homes on this site are the ones
+          we manage. Rent, deposit, and the application fee are on the listing before you apply.
         </p>
         <div className="mt-10 space-y-6 text-base leading-relaxed text-ink/90">
           <p>
-            Renters deserve to know the rent, deposit, and application fee before they start. Owners deserve tenants who
-            meet clear standards. We work both sides of that agreement from an office based in {OFFICE.city},{" "}
-            {OFFICE.state}.
+            We answer in writing: the contact form, email at {OFFICE.email}, and text at {OFFICE.phone}. We do not take
+            phone calls. Showings are booked on the listing calendar and confirmed by message.
           </p>
           <p>
-            Every listing on this site is a home we manage. Search by city, request a showing, and apply from your phone.
-            What you see here is what we are actively showing.
+            If a photo is missing, the page says so. We would rather show a labeled placeholder than a picture of a
+            different house.
           </p>
         </div>
         <div className="mt-12 rounded-2xl bg-surface p-6 outline outline-1 outline-line">

@@ -1,4 +1,6 @@
-import raw from "@/data/listings.json";
+import raw from "../data/listings.json";
+
+export type ListingStatus = "available" | "pending" | "rented" | "draft";
 
 export type Listing = {
   slug: string;
@@ -20,19 +22,23 @@ export type Listing = {
   amenities: string[];
   pets: string | null;
   neighborhood: string | null;
+  status?: ListingStatus;
 };
 
 export const listings = raw as Listing[];
 
 export const OFFICE = {
   name: "Peace Home Rental",
+  owner: "Peggy Howard",
   phone: "+1 407-655-3079",
-  phoneHref: "tel:+14076553079",
+  /** Text only. The office does not take phone calls. */
+  smsHref: "sms:+14076553079",
   email: "contact@peacehomerental.com",
   emailHref: "mailto:contact@peacehomerental.com",
-  city: "Tampa",
-  state: "FL",
-  tagline: "Private homes. Trusted listings. Peace of mind.",
+  city: "Palestine",
+  state: "TX",
+  tagline: "Homes for rent, with the terms in writing.",
+  replyPromise: "We read messages on weekdays and reply in writing, usually within one business day.",
 };
 
 export function formatRent(amount: number): string {
@@ -62,9 +68,9 @@ export type Market = {
   count: number;
 };
 
-export function getMarkets(): Market[] {
+export function getMarkets(source: Listing[] = listings): Market[] {
   const map = new Map<string, Market>();
-  for (const l of listings) {
+  for (const l of source) {
     const city = l.city.trim();
     const state = l.state.trim();
     const key = `${city}, ${state}`;
@@ -82,13 +88,13 @@ export type SearchFilters = {
   maxRent?: string;
 };
 
-export function searchListings(filters: SearchFilters): Listing[] {
+export function searchListings(filters: SearchFilters, source: Listing[] = listings): Listing[] {
   const q = filters.q?.trim().toLowerCase() ?? "";
   const city = filters.city?.trim().toLowerCase() ?? "";
   const beds = filters.beds ? Number(filters.beds) : null;
   const maxRent = filters.maxRent ? Number(filters.maxRent) : null;
 
-  return listings.filter((l) => {
+  return source.filter((l) => {
     if (city && !`${l.city}, ${l.state}`.toLowerCase().includes(city) && !l.city.toLowerCase().includes(city)) {
       return false;
     }
@@ -105,12 +111,12 @@ export function searchListings(filters: SearchFilters): Listing[] {
   });
 }
 
-export function featuredListings(limit = 6): Listing[] {
-  return [...listings].sort((a, b) => b.rent - a.rent).slice(0, limit);
+export function featuredListings(limit = 6, source: Listing[] = listings): Listing[] {
+  return [...source].sort((a, b) => b.rent - a.rent).slice(0, limit);
 }
 
-export function relatedListings(listing: Listing, limit = 3): Listing[] {
-  return listings
+export function relatedListings(listing: Listing, limit = 3, source: Listing[] = listings): Listing[] {
+  return source
     .filter((l) => l.slug !== listing.slug)
     .map((l) => {
       let score = 0;
@@ -131,11 +137,11 @@ export function mapsUrl(listing: Listing): string {
   return `https://www.google.com/maps/search/?api=1&query=${q}`;
 }
 
-export function stats() {
-  const rents = listings.map((l) => l.rent);
+export function stats(source: Listing[] = listings) {
+  const rents = source.map((l) => l.rent);
   return {
-    homes: listings.length,
-    markets: getMarkets().length,
-    from: Math.min(...rents),
+    homes: source.length,
+    markets: getMarkets(source).length,
+    from: rents.length ? Math.min(...rents) : 0,
   };
 }

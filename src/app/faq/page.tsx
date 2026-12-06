@@ -10,7 +10,7 @@ export const metadata = {
 const faqs = [
   {
     q: "How do I schedule a showing?",
-    a: "Create a renter account, verify your email, add a phone number, and accept rental policies. Then open any listing and choose Request a tour, or call the office.",
+    a: "Create a renter account and verify your email. Open the home and choose a date on its calendar. The office confirms the time in writing.",
   },
   {
     q: "Why do I need email and customer verification?",
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "What does it cost to apply?",
-    a: "Each listing shows the application fee before you start. You are not charged until you confirm and submit. You must be a verified customer to send an application interest request.",
+    a: "Each listing shows the application fee before you start. Sending the application does not charge you. Online payment opens only when Stripe is configured, and only after you submit.",
   },
   {
     q: "What income and credit do you require?",
@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "Do you take online rent payments?",
-    a: "Payment instructions are provided after you are approved and signed. Do not send money before a written lease.",
+    a: "After your application is approved, rent and the deposit can be paid by card through Stripe. If Stripe is not configured, the payment page stays disabled and nothing is marked paid.",
   },
 ];
 
@@ -66,7 +66,7 @@ export default function FaqPage() {
         <div className="mt-12 rounded-2xl bg-surface p-6 outline outline-1 outline-line">
           <h2 className="font-display text-3xl text-forest">Still have a question?</h2>
           <p className="mt-2 text-sm text-ink-muted">
-            Call {OFFICE.phone} or email {OFFICE.email}. We usually reply within one business day.
+            Email {OFFICE.email} or use the contact form. Text {OFFICE.phone} if you prefer. We do not take phone calls.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
