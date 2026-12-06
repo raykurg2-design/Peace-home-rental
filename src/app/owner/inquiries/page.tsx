@@ -104,8 +104,8 @@ export default function OwnerInquiriesPage() {
                 </a>
               ) : null}
               {i.customerPhone ? (
-                <a href={`tel:${i.customerPhone}`} className="font-medium text-forest hover:underline">
-                  {i.customerPhone}
+                <a href={`sms:${i.customerPhone}`} className="font-medium text-forest hover:underline">
+                  Text {i.customerPhone}
                 </a>
               ) : null}
               <Link href="/owner/messages" className="font-medium text-forest hover:underline">

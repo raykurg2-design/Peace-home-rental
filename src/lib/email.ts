@@ -115,7 +115,7 @@ export async function sendWelcomeEmail(input: {
       <p>Welcome to ${escapeHtml(OFFICE.name)}. Your email is confirmed.</p>
       <p>Next, finish customer verification in your account so you can request tours, start applications, and message the office.</p>
       <p><a href="${input.accountUrl}">Open my account</a></p>
-      <p>Questions? Call ${escapeHtml(OFFICE.phone)} or reply to this email.</p>
+      <p>Questions? Write us at ${escapeHtml(OFFICE.email)}. We reply in writing.</p>
       <p>— ${escapeHtml(OFFICE.name)}</p>
     `,
   });
@@ -185,6 +185,48 @@ export async function sendOwnerInquiryNoticeEmail(input: {
       <blockquote style="border-left:3px solid #2c4a3e;padding-left:12px;color:#555">${escapeHtml(input.message)}</blockquote>
       <p><a href="${input.ownerUrl}">Open owner inquiries</a></p>
     `,
+  });
+}
+
+export async function sendOwnerContactEmail(input: {
+  name: string;
+  email: string;
+  phone: string | null;
+  subject: string;
+  body: string;
+  idempotencyKey: string;
+}): Promise<SendResult> {
+  return sendMail({
+    to: ownerNotifyEmail(),
+    subject: `Message: ${input.subject}`,
+    idempotencyKey: input.idempotencyKey,
+    html: `
+      <p>New message for ${escapeHtml(OFFICE.name)}.</p>
+      <p>${escapeHtml(input.name)} · ${escapeHtml(input.email)}${input.phone ? ` · ${escapeHtml(input.phone)}` : ""}</p>
+      <p><strong>${escapeHtml(input.subject)}</strong></p>
+      <blockquote style="border-left:3px solid #1e3a34;padding-left:12px;color:#333">${escapeHtml(input.body)}</blockquote>
+    `,
+  });
+}
+
+export async function sendApplicationNoticeEmail(input: {
+  to: string;
+  name: string;
+  listingTitle: string;
+  idempotencyKey: string;
+  forOwner?: boolean;
+}): Promise<SendResult> {
+  const subject = input.forOwner
+    ? `Application received: ${input.listingTitle}`
+    : `We received your application for ${input.listingTitle}`;
+  const html = input.forOwner
+    ? `<p>${escapeHtml(input.name)} applied for <strong>${escapeHtml(input.listingTitle)}</strong>.</p><p>Review it in the owner workspace.</p>`
+    : `<p>Hi ${escapeHtml(input.name)},</p><p>We received your rental application for <strong>${escapeHtml(input.listingTitle)}</strong>. The office will reply in writing.</p><p>— ${escapeHtml(OFFICE.name)}</p>`;
+  return sendMail({
+    to: input.to,
+    subject,
+    idempotencyKey: input.idempotencyKey,
+    html,
   });
 }
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { OwnerShell } from "@/components/OwnerShell";
 import { OwnerUnauthorized } from "@/components/OwnerUnauthorized";
-import { getOwnerAccess } from "@/lib/owner-auth";
+import { getOwnerAccess, ownerPasswordConfigured } from "@/lib/owner-auth";
 
 export const dynamic = "force-dynamic";
 
@@ -20,11 +20,11 @@ export default async function OwnerLayout({ children }: { children: React.ReactN
   const access = await getOwnerAccess();
 
   if (!access.ok) {
-    return <OwnerUnauthorized />;
+    return <OwnerUnauthorized passwordConfigured={ownerPasswordConfigured()} />;
   }
 
   return (
-    <OwnerShell viewerName={access.identity.name} simulated={access.simulated}>
+    <OwnerShell viewerName={access.name} simulated={access.simulated}>
       {children}
     </OwnerShell>
   );

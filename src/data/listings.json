@@ -12,7 +12,7 @@
     "zip": "97217",
     "street": "1606 N Church St",
     "images": [
-      "https://peacehomerental.com/properties/1606-n-church-st/01.jpg"
+      "/properties/1606-n-church-st/01.jpg"
     ],
     "lat": 45.5631973,
     "lng": -122.683617,
@@ -51,7 +51,7 @@
     "zip": "97236",
     "street": "3338 SE 156th Ave, Unit A",
     "images": [
-      "https://peacehomerental.com/properties/3338-se-156th-ave-a/01.jpg"
+      "/properties/3338-se-156th-ave-a/01.jpg"
     ],
     "lat": 45.498153,
     "lng": -122.503552,
@@ -84,19 +84,17 @@
   },
   {
     "slug": "5000-huppel-ave-orlando-fl-32811-available-to-rent",
-    "title": "5000 Huppel Ave Orlando, FL 32811 Available to rent ",
+    "title": "5000 Huppel Ave Orlando, FL 32811 Available to rent",
     "description": "Recently renovated 1 bedroom 1 bath (walk-in style shower) house with all new flooring, kitchen cabinets, quartz counter-tops, new lighting and plumbing fixtures throughout, new tile surround in the bathroom, brand new high-efficiency AC system, high-efficiency tank-less water heater. Stackable washer and dryer included.",
     "rent": 600,
     "beds": 1,
     "baths": 1,
     "sqft": 954,
-    "city": "Orlando ",
+    "city": "Orlando",
     "state": "FL",
     "zip": "32811",
     "street": "5000 Huppel Ave",
-    "images": [
-      "/brand/hero.jpg"
-    ],
+    "images": [],
     "lat": 28.5361944,
     "lng": -81.437237,
     "deposit": 250,
@@ -104,8 +102,8 @@
     "amenities": [
       "High-efficiency AC system High-efficiency tank-less water heater New flooring New kitchen cabinets New lighting fixtures Pet Friendly Quartz counter-tops Recently renovated Walk-in style shower Washer & Dryer In Unit"
     ],
-    "pets": true,
-    "neighborhood": "Silver Hills-Bella Vita "
+    "pets": "Pets considered",
+    "neighborhood": "Silver Hills-Bella Vita"
   },
   {
     "slug": "116-w-osborne-ave",
@@ -120,7 +118,7 @@
     "zip": "33603",
     "street": "116 W Osborne Ave",
     "images": [
-      "https://peacehomerental.com/properties/116-w-osborne-ave/01-exterior.jpg"
+      "/properties/116-w-osborne-ave/01-exterior.jpg"
     ],
     "lat": 27.988617,
     "lng": -82.460995,
@@ -156,7 +154,7 @@
     "zip": "08817",
     "street": "6 Orange St, Unit B",
     "images": [
-      "https://peacehomerental.com/properties/6-orange-st-b/01-exterior.jpg"
+      "/properties/6-orange-st-b/01-exterior.jpg"
     ],
     "lat": 40.50136,
     "lng": -74.40938,
@@ -173,7 +171,7 @@
       "No pets",
       "Non-smoking"
     ],
-    "pets": false,
+    "pets": "No pets",
     "neighborhood": "Haven Homes"
   },
   {
@@ -189,7 +187,7 @@
     "zip": "10314",
     "street": "111 Fields Ave, Floor 1",
     "images": [
-      "https://peacehomerental.com/properties/111-fields-ave-1/01-exterior.jpg"
+      "/properties/111-fields-ave-1/01-exterior.jpg"
     ],
     "lat": 40.600057,
     "lng": -74.137508,
@@ -213,7 +211,7 @@
   {
     "slug": "3b-shady-mill-rd",
     "title": "3B Shady Mill Rd",
-    "description": "A studio apartment with 1 bathroom and 900 square feet at 3B Shady Mill Rd in Bearsville, New York, about two and a half miles from the center of Woodstock and under a mile from Bearsville restaurants and the Cub Market. The home sits by Cooper Lake Stream and the Sawkill, with vaulted ceilings, wood floors, sliding glass doors, a deck, cable and Wi-Fi, and off-street parking. Heat is baseboard and a wall furnace. Cooling is a window air conditioner. Laundry is not in the unit. The renter pays utilities, cable, Wi-Fi, garbage, heat fuel, and snow removal to the door. The landlord pays for snow plowing. Small dogs are allowed. Call about a pet. There is no pet fee. Available now. Shown by appointment. Equal Housing Opportunity.",
+    "description": "A studio apartment with 1 bathroom and 900 square feet at 3B Shady Mill Rd in Bearsville, New York, about two and a half miles from the center of Woodstock and under a mile from Bearsville restaurants and the Cub Market. The home sits by Cooper Lake Stream and the Sawkill, with vaulted ceilings, wood floors, sliding glass doors, a deck, cable and Wi-Fi, and off-street parking. Heat is baseboard and a wall furnace. Cooling is a window air conditioner. Laundry is not in the unit. The renter pays utilities, cable, Wi-Fi, garbage, heat fuel, and snow removal to the door. The landlord pays for snow plowing. Small dogs are allowed. Ask in writing about a pet. There is no pet fee. Available now. Shown by appointment. Equal Housing Opportunity.",
     "rent": 800,
     "beds": 1,
     "baths": 1,
@@ -222,9 +220,7 @@
     "state": "NY",
     "zip": "12409",
     "street": "3B Shady Mill Rd",
-    "images": [
-      "/brand/hero.jpg"
-    ],
+    "images": [],
     "lat": 42.059788,
     "lng": -74.159039,
     "deposit": 300,
@@ -258,7 +254,7 @@
     "zip": "07885",
     "street": "111 E Dewey Ave",
     "images": [
-      "https://peacehomerental.com/properties/avalon-exterior.jpg"
+      "/properties/avalon-exterior.jpg"
     ],
     "lat": 40.906516,
     "lng": -74.575124,
@@ -295,7 +291,7 @@
     "zip": "32826",
     "street": "13717 Glasser Ave",
     "images": [
-      "https://peacehomerental.com/properties/13717-glasser-ave/01.jpg"
+      "/properties/13717-glasser-ave/01.jpg"
     ],
     "lat": 28.583338,
     "lng": -81.18607,
@@ -330,7 +326,7 @@
     "zip": "32829",
     "street": "10530 Derringer Dr",
     "images": [
-      "https://peacehomerental.com/properties/10530-derringer-dr/01.jpg"
+      "/properties/10530-derringer-dr/01.jpg"
     ],
     "lat": 28.4929036,
     "lng": -81.2359177,
@@ -345,7 +341,7 @@
       "Heat",
       "Non-smoking"
     ],
-    "pets": true,
+    "pets": "Pets considered",
     "neighborhood": "Vista East"
   },
   {
@@ -361,7 +357,7 @@
     "zip": "32805",
     "street": "3024 Herold Dr",
     "images": [
-      "https://peacehomerental.com/properties/3024-herold-dr/01.jpg"
+      "/properties/3024-herold-dr/01.jpg"
     ],
     "lat": 28.5368816,
     "lng": -81.4153245,
@@ -386,7 +382,7 @@
     "zip": "32804",
     "street": "205 E New Hampshire St",
     "images": [
-      "https://peacehomerental.com/properties/205-e-new-hampshire-st/01.jpg"
+      "/properties/205-e-new-hampshire-st/01.jpg"
     ],
     "lat": 28.56793,
     "lng": -81.37513,
@@ -421,7 +417,7 @@
     "zip": "32809",
     "street": "927 Hoffner Ave",
     "images": [
-      "https://peacehomerental.com/properties/hoffner-front.jpg"
+      "/properties/hoffner-front.jpg"
     ],
     "lat": 28.47549,
     "lng": -81.366286,
@@ -445,7 +441,7 @@
       "Corner lot",
       "Blinds"
     ],
-    "pets": false,
+    "pets": "No pets",
     "neighborhood": "Pine Castle"
   },
   {
@@ -461,7 +457,7 @@
     "zip": "32803",
     "street": "103 N Hillside Ave",
     "images": [
-      "https://peacehomerental.com/properties/103-n-hillside-ave/01.jpg"
+      "/properties/103-n-hillside-ave/01.jpg"
     ],
     "lat": 28.5443005,
     "lng": -81.3534691,
@@ -475,7 +471,7 @@
       "Stainless Steel Appliances",
       "Non-smoking"
     ],
-    "pets": true,
+    "pets": "Pets considered",
     "neighborhood": "Thornton Park"
   },
   {
@@ -491,7 +487,7 @@
     "zip": "32806",
     "street": "216 E Kaley St",
     "images": [
-      "https://peacehomerental.com/properties/216-e-kaley-st/01.jpg"
+      "/properties/216-e-kaley-st/01.jpg"
     ],
     "lat": 28.5200375,
     "lng": -81.3746304,
@@ -527,7 +523,7 @@
     "zip": "32805",
     "street": "601 W Jackson St",
     "images": [
-      "https://peacehomerental.com/properties/601-w-jackson-st/01.jpg"
+      "/properties/601-w-jackson-st/01.jpg"
     ],
     "lat": 28.5394348,
     "lng": -81.3871077,
@@ -561,7 +557,7 @@
     "zip": "91766",
     "street": "1677 Farnam Pl",
     "images": [
-      "https://peacehomerental.com/properties/farnam-front.jpg"
+      "/properties/farnam-front.jpg"
     ],
     "lat": 34.04144,
     "lng": -117.74292,
@@ -584,7 +580,7 @@
       "Vinyl plank floors",
       "Mini-split A/C"
     ],
-    "pets": false,
+    "pets": "No pets",
     "neighborhood": "Pomona"
   },
   {
@@ -600,7 +596,7 @@
     "zip": "33606",
     "street": "1014 W De Leon Street",
     "images": [
-      "https://peacehomerental.com/properties/deleon-ext.jpg"
+      "/properties/deleon-ext.jpg"
     ],
     "lat": 27.9426,
     "lng": -82.4709,
@@ -632,7 +628,7 @@
     "zip": "33606",
     "street": "1601 Bayshore Boulevard, Unit 4",
     "images": [
-      "https://peacehomerental.com/properties/bayshore-ext.jpg"
+      "/properties/bayshore-ext.jpg"
     ],
     "lat": 27.9309,
     "lng": -82.4836,
@@ -663,7 +659,7 @@
     "zip": "33606",
     "street": "807 S Edison Avenue (rear)",
     "images": [
-      "https://peacehomerental.com/properties/garden-ext.jpg"
+      "/properties/garden-ext.jpg"
     ],
     "lat": 27.9371,
     "lng": -82.4756,

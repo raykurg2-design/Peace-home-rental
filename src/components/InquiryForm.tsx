@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { FormEvent, Suspense, useEffect, useState } from "react";
-import { OFFICE, type Listing } from "@/lib/listings";
+import type { Listing } from "@/lib/listings";
 import { fetchCustomer, type CustomerPublic } from "@/lib/customer-client";
 import type { InquiryKind } from "@/lib/rental-types";
 
@@ -118,12 +118,12 @@ function InquiryFormInner({
               Open messages
             </Link>
           ) : null}
-          <a
-            href={OFFICE.phoneHref}
+          <Link
+            href="/contact"
             className="rounded-md bg-paper px-5 py-3 text-sm font-semibold text-forest outline outline-1 outline-line"
           >
-            Call {OFFICE.phone}
-          </a>
+            Write the office
+          </Link>
           <Link
             href="/properties"
             className="rounded-md bg-paper px-5 py-3 text-sm font-semibold text-forest outline outline-1 outline-line"

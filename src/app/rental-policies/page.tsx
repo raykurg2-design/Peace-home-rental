@@ -30,9 +30,9 @@ export default function RentalPoliciesPage() {
           <section>
             <h2 className="font-display text-3xl text-forest">Deposits and fees</h2>
             <p className="mt-3 text-ink-muted">
-              Security deposits and application fees are shown on each listing. Deposits are refundable per the written
-              lease and applicable law. {OFFICE.name} does not collect rent or deposits through unsolicited messages —
-              only through official lease instructions.
+              Security deposits and application fees are shown on each listing. Deposits follow the written lease and
+              applicable law. {OFFICE.name} does not collect rent through unsolicited messages. Online payments, when
+              Stripe is configured, are started from your account and recorded only after Stripe confirms the charge.
             </p>
           </section>
 
